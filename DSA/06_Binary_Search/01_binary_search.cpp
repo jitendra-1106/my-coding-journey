@@ -5,7 +5,7 @@ using namespace std;
 // Binary Search requires a sorted array/vector.
 
 //Iterative Binary Search  //O(logn)  //space complexity : O(1)
-int binarySearch(vector<int> arr, int n, int target){ 
+int binarySearch(vector<int> &arr, int n, int target){ 
     int start = 0, end = n - 1;
 
     while(start <= end){
@@ -28,7 +28,7 @@ int binarySearch(vector<int> arr, int n, int target){
 
 
 //Recursive Binary Search  //O(logn)  //space complexity : O(logn)(Recursive calls use the call stack)
-int BinarySearch(vector<int> arr, int target, int start, int end){
+int BinarySearch(vector<int> &arr, int target, int start, int end){
     if(start <= end){
         int mid = start + (end - start)/2;
 
